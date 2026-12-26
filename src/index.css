@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+body {
+  font-family: 'Manrope', sans-serif;
+}
+
+
+/* Pagination container */
+.swiper-pagination {
+  right: 40px !important; 
+  left: auto !important; 
+  top: 50% !important; 
+  transform: translateY(-50%) !important; 
+  bottom: auto !important;
+  display: flex !important;
+  flex-direction: column !important; 
+  gap: 14px !important; /* Lines ke beech ka gap */
+  width: auto !important;
+}
+
+/* Har dot (line) */
+.swiper-pagination-bullet {
+  width: 25px !important; /* Lambai (kam kar di) */
+  height: 2px !important; /* Motai (ekdum patli line) */
+  background-color: #ffffff !important; /* Pure White color */
+  border-radius: 0px !important; /* Sharp edges */
+  opacity: 0.5 !important; /* Jo active nahi hai wo halki dikhegi */
+  transition: all 0.4s ease !important;
+  margin: 0 !important;
+}
+
+/* Jo slide currently active hai */
+.swiper-pagination-bullet-active {
+  opacity: 1 !important; /* Active line ekdum bright white */
+  width: 45px !important; /* Active line thodi lambi */
+  background-color: #ffffff !important; /* White hi rakha hai */
+  box-shadow: 0 0 5px rgba(255,255,255,0.8); /* Halka sa glow taaki image par saaf dikhe */
+}
+
+@keyframes marquee-left {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+@keyframes marquee-right {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+.animate-marquee-left {
+  animation: marquee-left 25s linear infinite;
+}
+.animate-marquee-right {
+  animation: marquee-right 25s linear infinite;
+}
+
+
+/* === CUSTOM SCROLLBAR (THIN & CLEAN) === */
+
+/* Scrollbar ki total width */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 10px; /* Thoda mota taaki arrows dikhein */
+}
+
+/* Scrollbar ka track (background) */
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #eef2f6; /* Halka grey/blue background */
+  border-radius: 8px;
+}
+
+/* Scrollbar ka thumb (jo slide hota hai) */
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #64748b; /* Dark slate grey */
+  border-radius: 8px;
+  border: 2px solid #eef2f6; /* Track ke saath blend karne ke liye border */
+}
+
+/* Hover karne par thumb thoda dark ho */
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+/* Scrollbar ke top aur bottom arrows */
+.custom-scrollbar::-webkit-scrollbar-button {
+  display: block;
+  height: 12px;
+  background-color: #eef2f6;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 8px;
+}
+
+/* Up arrow */
+.custom-scrollbar::-webkit-scrollbar-button:single-button:vertical:decrement {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='8' height='8' fill='%23475569'><path d='M4 2 L8 6 L0 6 Z'/></svg>");
+}
+
+/* Down arrow */
+.custom-scrollbar::-webkit-scrollbar-button:single-button:vertical:increment {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='8' height='8' fill='%23475569'><path d='M4 6 L0 2 L8 2 Z'/></svg>");
+}
+
+
+@keyframes marquee-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee-left {
+  animation: marquee-left 25s linear infinite;
+}

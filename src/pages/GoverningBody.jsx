@@ -1,0 +1,31 @@
+import { FileText, Download } from "lucide-react";
+
+export default function GoverningBody() {
+  return (
+    <div className="w-full bg-[#f8f9fa] pt-[130px] pb-20">
+      <div className="max-w-[1100px] mx-auto px-6">
+        <div className="bg-white rounded-[2rem] p-8 md:p-14 shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-gray-100">
+          <h1 className="text-3xl font-bold text-[#f58220] mb-8">Governing Body</h1>
+          
+          <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 p-6 bg-[#f8f9fa] rounded-2xl border border-gray-100">
+            <div className="bg-blue-50 text-[#0059a3] p-3 rounded-xl">
+              <FileText size={28} />
+            </div>
+            <div className="flex-1">
+              <p className="font-bold text-gray-900 text-lg">Governing Body Members</p>
+              <p className="text-sm text-gray-500">Click here to view/download the PDF</p>
+            </div>
+            <a 
+              href="/pdfs/governing_body.pdf" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 bg-[#0059a3] text-white px-6 py-2.5 rounded-lg font-bold hover:bg-blue-800 transition shadow-md"
+            >
+              Click Here <Download size={18} />
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
